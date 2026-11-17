@@ -1,6 +1,221 @@
 🪓 TRAJECTORY OS FOR NEW WORLD 🛸 
 ![Old_World_New_World](img/Old_World_New_World.png)
 
+# NAUKA MA JUŻ PRAWIE WSZYSTKO. OPRÓCZ SYSTEMU OPERACYJNEGO.
+
+### O narodzinach infrastruktury badawczej, której poszczególne elementy powstają szybciej niż zdolność do ich połączenia
+
+*LifeNode — TRAJECTORY OS | Listopad 2026*
+
+Istnieją momenty w historii technologii, w których najważniejszym wydarzeniem nie jest pojawienie się kolejnego wynalazku. Jest nim dostrzeżenie, że kilka pozornie niezależnych kierunków rozwoju zaczyna tworzyć warunki do powstania czegoś, czego żaden z nich nie byłby w stanie zbudować samodzielnie. Prawdopodobnie właśnie znajdujemy się w takim momencie.
+
+Procesory zaczynają dostosowywać swoją architekturę do wykonywanych obliczeń. Modele sztucznej inteligencji przestają być wyłącznie uniwersalnymi generatorami odpowiedzi, stając się wyspecjalizowanymi instrumentami naukowymi. Instytucje badawcze budują federacyjne sieci infrastruktury obliczeniowej. Jednocześnie powstają coraz bardziej wyrafinowane metody oceny rzeczywistych zdolności poznawczych autonomicznych agentów.
+
+Cztery odrębne rewolucje technologiczne. Cztery warstwy potencjalnie tej samej maszyny. Problem polega na tym, że nadal brakuje infrastruktury, która pozwoliłaby wykorzystać je jako elementy jednego długotrwałego, weryfikowalnego procesu badawczego.
+
+---
+
+## I. Materia, która przestaje być bierna
+
+Przez większość historii informatyki sprzęt stanowił względnie niezmienne środowisko, do którego należało dostosować oprogramowanie. Architektura była dana. Algorytm musiał nauczyć się w niej funkcjonować.
+
+Rozwój rekonfigurowalnych architektur obliczeniowych stopniowo podważa ten podział. Sprzęt może w coraz większym stopniu odpowiadać na charakter wykonywanego procesu, dynamicznie reorganizując sposób wykorzystania dostępnych zasobów. To nie tylko kolejna metoda zwiększania wydajności. To zmiana relacji między obliczeniem a jego fizycznym nośnikiem.
+
+Wyobraźmy sobie przyszłe środowisko badawcze, w którym symulacja fizyczna, analiza sygnału biologicznego, optymalizacja molekularna i wnioskowanie modelu AI nie muszą konkurować o identyczną, sztywno zdefiniowaną architekturę. Infrastruktura obliczeniowa staje się zmienną uczestniczącą w organizacji eksperymentu.
+
+Materia zaczyna dostosowywać się do procesu. Ale nadal nie wie, jakiemu procesowi powinna służyć.
+
+## II. Inteligencja, która przestaje być uniwersalna
+
+Pierwsza fala generatywnej sztucznej inteligencji była zdominowana przez ideę jednego modelu potrafiącego odpowiedzieć na niemal każde pytanie. Przyszłość nauki może jednak należeć do czegoś zupełnie innego: heterogenicznych ekosystemów wyspecjalizowanych inteligencji.
+
+Jeden model analizuje struktury molekularne. Inny rozpoznaje anomalie w szeregach czasowych. Kolejny projektuje procedury eksperymentalne. Jeszcze inny sprawdza poprawność matematyczną hipotez albo poszukuje sprzeczności w dokumentacji. Nie chodzi o stworzenie cyfrowego naukowca, który wie wszystko, lecz o stworzenie środowiska, w którym wiele różnych form kompetencji poznawczych może uczestniczyć w jednym procesie odkrywania.
+
+Taka architektura przypominałaby bardziej interdyscyplinarne laboratorium niż pojedynczy superinteligentny umysł. Pojawia się jednak fundamentalny problem. Ktoś musi wiedzieć, dlaczego dany agent został uruchomiony, jakie otrzymał informacje, na jakiej podstawie podjął decyzję i w jaki sposób jego rezultat zmienia dalszy przebieg badań.
+
+Sama inteligencja poszczególnych komponentów nie gwarantuje inteligencji całego systemu.
+
+## III. Laboratorium, które przestaje mieć adres
+
+Trzecia rewolucja zachodzi na poziomie organizacji infrastruktury naukowej. Superkomputery, laboratoria, repozytoria danych, instrumenty pomiarowe i wyspecjalizowane zespoły badawcze mogą coraz częściej funkcjonować jako elementy rozproszonego środowiska.
+
+Przyszły projekt naukowy nie musi być realizowany w jednym budynku, przez jeden zespół ani nawet w jednym państwie. Eksperyment może rozpocząć się od symulacji wykonanej w Norwegii, zostać zweryfikowany przez niezależną grupę w Japonii, wymagać specjalistycznej infrastruktury fotonicznej w Polsce i zakończyć się analizą danych na amerykańskim superkomputerze.
+
+Nie jest to już wyłącznie kwestia dostępu do odpowiednio dużej mocy obliczeniowej. Jest to problem organizacji współzależności. Im więcej komponentów uczestniczy w badaniach, tym większa staje się liczba relacji, które trzeba utrzymać, synchronizować, dokumentować i interpretować.
+
+Sieć umożliwia przesyłanie informacji. Nie gwarantuje jednak zachowania ciągłości ich znaczenia. Internet połączył komputery. Git połączył historie modyfikacji kodu. Przyszła infrastruktura naukowa musi połączyć historie powstawania wiedzy.
+
+## IV. Inteligencja, której nie wolno wierzyć na słowo
+
+Czwarta warstwa może okazać się najważniejsza ze wszystkich. Wraz z rosnącą autonomią systemów AI pojawia się konieczność opracowania instrumentów pozwalających oceniać nie tylko poprawność ich odpowiedzi, lecz także zdolność do samodzielnego odkrywania reguł, aktualizowania hipotez i rozpoznawania granic własnej wiedzy.
+
+Różnica między rozwiązaniem zadania a odkryciem mechanizmu jest fundamentalna. System może doskonale radzić sobie z problemami, których strukturę określił wcześniej człowiek, a jednocześnie pozostawać niemal bezradny wobec zjawiska, którego reguły nie zostały jeszcze zidentyfikowane. W nauce właśnie takie sytuacje mają największe znaczenie.
+
+Potrzebujemy więc metod badania zachowania agentów w czasie: ich reakcji na sprzeczne dane, nieudane eksperymenty, zmianę warunków początkowych czy błędne założenia. Ocena sztucznej inteligencji zaczyna przesuwać się od analizy pojedynczego rezultatu ku analizie trajektorii jego powstawania.
+
+Jest to znacznie głębsza zmiana, niż mogłoby się wydawać. Przedmiotem weryfikacji przestaje być wyłącznie odpowiedź. Staje się nim proces poznawczy.
+
+## V. Brakująca warstwa
+
+Mamy zatem adaptowalny sprzęt, wyspecjalizowane inteligencje, rozproszone zasoby oraz instrumenty weryfikacji. Każdy z tych kierunków rozwija się niezwykle szybko. Ale eksperyment naukowy nie jest żadnym z nich. Nie jest procesorem, modelem AI, zbiorem danych ani benchmarkiem. Jest rozciągniętym w czasie procesem transformacji niewiedzy w wiedzę.
+
+Proces ten posiada własną historię, zależności, punkty decyzyjne, ślepe uliczki, rewizje, ograniczenia metodologiczne oraz zmieniające się cele. Może trwać godzinę, dziesięć lat albo całe pokolenie.
+
+Tymczasem znaczna część współczesnej infrastruktury cyfrowej została zaprojektowana do przechowywania rezultatów pracy, a nie do zachowywania jej pełnej ciągłości epistemicznej. Przechowujemy publikacje, kod, dane, korespondencję, raporty i wyniki eksperymentów. Każdy z tych elementów może istnieć w innym systemie, podlegać innym zasadom wersjonowania i być interpretowany przez innych uczestników.
+
+Pomiędzy nimi istnieje jednak coś znacznie trudniejszego do zapisania: historia tego, dlaczego wydarzyło się właśnie to, co się wydarzyło.
+
+Dlaczego porzucono hipotezę? Dlaczego zmieniono parametr? Dlaczego wynik uznano za artefakt? Dlaczego jeden kierunek rozwoju został zamknięty, a inny otrzymał kolejne zasoby?
+
+To właśnie w tych przejściach znajduje się znaczna część inteligencji procesu badawczego. I to właśnie ona najłatwiej znika.
+
+## VI. LifeNode — miejsce, w którym problem przestaje być abstrakcją
+
+Istnieje interesujący sposób spojrzenia na tę sytuację: rozpoczęcie nie od projektowania uniwersalnego systemu zarządzania nauką, lecz od obserwacji problemów powstających podczas budowy rzeczywistego, wielodyscyplinarnego programu badawczego.
+
+Takim programem jest LifeNode.
+
+Jego poszczególne gałęzie obejmują między innymi analizę dynamiki sygnałów biologicznych, nieliniową fotonikę, projektowanie metasurface, koncepcje kwantowych architektur obliczeniowych, inżynierię biologiczną oraz metodologię weryfikacji złożonych trajektorii.
+
+Już pierwsza faza programu wymaga kompetencji z kilkunastu wyspecjalizowanych dziedzin. W perspektywie dalszego rozwoju poszczególne komponenty mogłyby angażować dziesiątki niezależnych zespołów i laboratoriów. Nie dlatego, że projekt od początku zakłada budowę wielkiej organizacji, lecz dlatego, że jego problemy fizyczne nie respektują granic istniejących dyscyplin naukowych.
+
+Przyjrzyjmy się trzem konkretnym liniom badawczym.
+
+### MODULE G — eksperyment jako historia rozstrzygnięć
+
+Module G rozwija metody analizy i walidacji dynamiki sygnałów, wykorzystując między innymi symulacje nieliniowych układów falowych. W jego historii eksperymentalnej występują zarówno wyniki pozytywne, jak i negatywne. Przykładem jest rozbieżność pomiędzy pozytywnym wynikiem testu dla przypadku ogniskującego a niezaliczonym testem kontrolnym dla przypadku rozogniskowującego w jednej z procedur wykorzystujących metodę SSFM.
+
+W konwencjonalnym obiegu informacji pozytywny rezultat może zostać wyeksponowany, natomiast nieudany test kontrolny pozostać w technicznym dzienniku eksperymentu. W architekturze trajectory-native oba wyniki stanowią integralne elementy tej samej historii poznawczej.
+
+Negatywny rezultat wpływa na zakres interpretacji wyniku pozytywnego, na konstrukcję kolejnych testów i na warunki, pod którymi inne komponenty projektu mogą korzystać z uzyskanych informacji.
+
+Nie wystarczy wiedzieć, że eksperyment został przeprowadzony. Trzeba wiedzieć, co zmienił.
+
+### MODULE H — gdy algorytm spotyka materię
+
+Module H bada koncepcję wykorzystania struktur fotonicznych jako fizycznych układów przetwarzania informacji, w tym analogowych korelatorów opartych na metasurface.
+
+Tutaj pojawia się zupełnie inny rodzaj problemu. Wynik teoretyczny musi ostatecznie spotkać się z ograniczeniami fizycznej implementacji: geometrią struktury, charakterystyką materiałową, tolerancjami wykonania, dynamiką światła i właściwościami układu sterowania.
+
+Matematyk, fizyk, specjalista od nanofabrykacji oraz inżynier oprogramowania nie pracują nad czterema niezależnymi problemami. Pracują nad różnymi przekrojami tej samej trajektorii technologicznej.
+
+Jeżeli założenie przyjęte w modelu matematycznym okazuje się niemożliwe do zrealizowania w danej architekturze fizycznej, informacja ta musi wrócić do wcześniejszych etapów procesu. Może zmienić model, wymusić przeprojektowanie eksperymentu albo doprowadzić do powstania alternatywnej gałęzi badawczej.
+
+Przekazywanie sobie raportów nie jest jeszcze rozwiązaniem tego problemu. Potrzebna jest infrastruktura, która rozpoznaje zależność między zmianą założenia a konsekwencjami dla całego procesu.
+
+### XENO-PHASE-TRAJECTORIES — niezależność poznania od wiedzy projektanta
+
+Xeno-Phase-Trajectories rozwija metodologię analizy dynamiki obserwowanych układów i walidacji instrumentu badawczego. Szczególnie interesującym przykładem jest Blind Onset Validity Protocol, którego zasadą jest rozpoznawanie początku badanego zjawiska na podstawie obserwowalnej trajektorii, bez korzystania z uprzednio znanych okien zdarzeń czy informacji o parametrach generujących dane.
+
+To problem o znaczeniu znacznie szerszym niż pojedynczy eksperyment. Jak rozpoznać, czy system rzeczywiście odkrył właściwość badanego procesu, czy jedynie wykorzystał informacje, które jego projektant nieświadomie przemycił do procedury?
+
+Analogiczne pytanie pojawia się dzisiaj w badaniach nad zdolnościami poznawczymi autonomicznych agentów AI. XPT i współczesne benchmarki autonomicznego odkrywania nie są tym samym instrumentem. Łączy je jednak fundamentalny problem epistemiczny: oddzielenie rzeczywistego rozpoznania struktury zjawiska od odtworzenia struktury wcześniej narzuconej przez człowieka.
+
+W obu przypadkach odpowiedź końcowa nie wystarcza. Trzeba kontrolować warunki, w których stała się możliwa.
+
+## VII. Trzy projekty, jeden problem infrastrukturalny
+
+Module G, Module H i XPT wykorzystują odmienne metody, badają odmienne klasy problemów i znajdują się na różnych etapach rozwoju. Nie tworzą obecnie jednego zintegrowanego urządzenia. Tworzą jednak realne środowisko, w którym można obserwować problemy uzasadniające powstanie TRAJECTORY OS.
+
+Wyobraźmy sobie przyszły scenariusz integracyjny. Procedura rozwijana w Module G identyfikuje interesującą właściwość dynamiczną sygnału. Powstaje hipoteza, że określoną operację matematyczną można zrealizować za pomocą fizycznej architektury rozwijanej w Module H. Metodologia wywodząca się z XPT dostarcza natomiast niezależnych zasad oceny, czy obserwowany efekt rzeczywiście odpowiada poszukiwanej dynamice.
+
+Każda z tych gałęzi może rozwijać się równolegle. W każdej mogą uczestniczyć inne zespoły, instrumenty i modele sztucznej inteligencji. Jednocześnie zmiana statusu jednego eksperymentu może wpłynąć na zasadność pracy wykonywanej w dwóch pozostałych gałęziach.
+
+Jeżeli test kontrolny podważy pierwotną interpretację sygnału, zespół fotoniczny musi otrzymać informację nie tylko o tym, że pojawił się nowy dokument, lecz również o tym, które z jego założeń utraciły podstawę eksperymentalną.
+
+Jeżeli fizyczna implementacja nie zapewni wymaganej charakterystyki, trzeba ustalić, które elementy modelu wymagają rewizji, a które pozostają niezależne od ograniczeń sprzętowych. Jeżeli procedura walidacyjna ujawni przeciek informacji, konieczne może być ponowne przeprowadzenie części eksperymentów, nawet jeśli ich wyniki wyglądały obiecująco.
+
+To właśnie moment, w którym zwykły system zarządzania zadaniami okazuje się niewystarczający. Problem nie polega na tym, że ktoś zapomniał wykonać zadanie. Polega na tym, że zmienił się epistemiczny status podstawy, na której zbudowano kolejne zadania.
+
+**System musi potrafić śledzić nie tylko przepływ pracy, lecz również propagację zmian w stanie wiedzy.**
+
+I nie jest to problem, który pojawia się dopiero w wielkich międzynarodowych konsorcjach. Zaczyna być widoczny już wtedy, gdy jeden architekt prowadzi kilka powiązanych linii badawczych, korzystając z wielu modeli AI, repozytoriów, protokołów eksperymentalnych i niezależnych historii walidacyjnych.
+
+To właśnie czyni obecny etap LifeNode szczególnie interesującym. Problem koordynacji można badać w małej skali, zanim jego konsekwencje staną się niekontrolowalne w dużej.
+
+## VIII. TRAJECTORY OS — infrastruktura, która wyrasta z własnego problemu
+
+W tej przestrzeni projektowej powstaje koncepcja TRAJECTORY OS. Nie jako kolejny model sztucznej inteligencji ani konkurencja dla GitHuba, superkomputerów czy istniejących platform naukowych, lecz jako proponowana warstwa koordynacji, której podstawową jednostką organizacyjną jest trajektoria badawcza.
+
+W klasycznym systemie operacyjnym zarządzamy procesami obliczeniowymi, pamięcią, urządzeniami i dostępem do zasobów. W systemie operacyjnym dla rozproszonego R&D należałoby zarządzać również hipotezami, zależnościami epistemicznymi, kontraktami eksperymentalnymi, historią decyzji oraz odpowiedzialnością poszczególnych uczestników.
+
+Agent może zostać wymieniony. Model AI może przestać istnieć. Laboratorium może zakończyć działalność. Architektura sprzętowa może ulec całkowitej zmianie. Trajektoria badawcza powinna jednak zachować swoją ciągłość.
+
+W LifeNode pewne elementy tej metodologii są już rozwijane w postaci kontraktów eksperymentalnych, bramek walidacyjnych, dzienników badań, protokołów audytowych, telemetrii oraz współpracy heterogenicznych modeli AI. Są to rozproszone elementy przyszłej architektury. TRAJECTORY OS stanowi próbę ich uogólnienia w jeden system.
+
+| Współczesny kierunek technologiczny | Odpowiadająca mu przestrzeń w LifeNode | Rola TRAJECTORY OS |
+|---|---|---|
+| Adaptowalne architektury sprzętowe | Module H, koncepcje Q-Core | Koordynacja zasobów, modeli i ograniczeń fizycznych |
+| Wyspecjalizowane modele AI | Heterogeniczna współpraca modeli | Przydział kompetencji, kontekstu i odpowiedzialności |
+| Rozproszona infrastruktura naukowa | Wielomodułowa struktura programu | Zarządzanie zależnościami między trajektoriami R&D |
+| Instrumenty oceny agentów | XPT jako analogia metodologiczna, audyty, bramki walidacyjne | Zachowanie warunków weryfikacji i statusów epistemicznych |
+
+Te cztery warstwy nie muszą zostać wynalezione od podstaw przez LifeNode. Ich rozwój odbywa się już w wielu niezależnych ośrodkach na świecie. Zadaniem TRAJECTORY OS jest zaprojektowanie sposobu, w jaki mogą uczestniczyć w jednym trwałym procesie poznawczym.
+
+W tym sensie LifeNode jest zarówno programem, który potrzebuje takiej infrastruktury, jak i środowiskiem, w którym można rozpocząć jej eksperymentalny rozwój.
+
+Powstaje szczególne sprzężenie. Program badawczy ujawnia problemy organizacyjne. Problemy te prowadzą do projektowania infrastruktury. Infrastruktura umożliwia rozwój bardziej złożonych programów, które ujawniają kolejne problemy.
+
+TRAJECTORY OS nie jest zatem jedynie narzędziem służącym do rozwoju LifeNode. Może stać się rezultatem badania samego procesu jego rozwoju.
+
+## IX. Problem skali, którego jeszcze nie dostrzegamy
+
+Wyobraźmy sobie projekt technologiczny wymagający współpracy kilkudziesięciu laboratoriów, setek specjalistów, tysięcy agentów AI oraz milionów eksperymentów wykonywanych na przestrzeni dwóch dekad.
+
+Każde laboratorium dysponuje innymi instrumentami. Każdy agent posiada inne kompetencje. Każda hipoteza może wpłynąć na wiele kolejnych gałęzi projektu. Niektóre wyniki pojawią się po kilku sekundach. Inne będą wymagały lat obserwacji.
+
+Część danych okaże się błędna dopiero po opublikowaniu kolejnych prac. Niektóre decyzje trzeba będzie odwrócić, mimo że zdążyły już wpłynąć na setki innych procesów.
+
+W takim środowisku zwiększenie inteligencji agentów nie rozwiązuje automatycznie problemu koordynacji. Może go nawet pogłębić. Im skuteczniejsze będą poszczególne komponenty, tym szybciej będą produkować nowe wyniki, zależności, hipotezy oraz rozgałęzienia procesu.
+
+Bez odpowiedniej infrastruktury organizacyjnej produktywność lokalna może prowadzić do chaosu globalnego. Cywilizacja może uzyskać zdolność generowania wiedzy szybciej, niż będzie potrafiła zachować jej spójność.
+
+Być może ograniczeniem przyszłej nauki nie będzie już niedostatek inteligencji. Będzie nim przepustowość epistemiczna całego systemu.
+
+## X. Od automatyzacji nauki do inżynierii epistemicznej
+
+Być może największym błędem współczesnej dyskusji o AI jest założenie, że przyszłość badań naukowych zależy przede wszystkim od odpowiedzi na pytanie: jak inteligentna stanie się sztuczna inteligencja?
+
+Istnieje inne, równie fundamentalne pytanie: jak zorganizować wiele różnych inteligencji, instrumentów i instytucji, aby ich współdziałanie prowadziło do kumulatywnego, weryfikowalnego odkrywania rzeczywistości?
+
+Pierwsze pytanie dotyczy rozwoju komponentu. Drugie dotyczy architektury całego środowiska poznawczego. To różnica pomiędzy budowaniem coraz szybszych neuronów a próbą zrozumienia, jak zorganizować układ nerwowy.
+
+W tym miejscu techniczna architektura TRAJECTORY OS spotyka się z podstawowym założeniem ontologicznym LifeNode:
+
+**PROCESS > STATE**
+
+Jeżeli właściwości złożonych systemów stają się poznawalne poprzez ich dynamikę, również sam proces poznawania powinien być traktowany jako obiekt posiadający dynamikę, historię i strukturę. Nie wystarczy więc projektować inteligentnych komponentów. Trzeba projektować warunki, w których ich działania mogą tworzyć trwałe, podlegające weryfikacji trajektorie poznawcze.
+
+Być może nadchodząca rewolucja naukowa będzie wymagała narodzin osobnej dyscypliny: inżynierii systemów epistemicznych. Dyscypliny, której przedmiotem nie jest wyłącznie informacja ani inteligencja, lecz projektowanie warunków, w których wiedza może powstawać, podlegać weryfikacji, zachowywać ciągłość i ewoluować pomimo wymiany uczestniczących w tym procesie komponentów.
+
+## EPILOG — Maszyna, która będzie większa od swoich twórców
+
+W XIX wieku rozwój nauki doprowadził do powstania nowoczesnego laboratorium. W XX wieku pojawiły się wielkie międzynarodowe instytucje badawcze. W XXI wieku zaczynamy budować komponenty infrastruktury, która potencjalnie pozwoli organizować proces odkrywania na skalę wcześniej nieosiągalną.
+
+Jej procesory mogą być rozsiane po całej planecie. Jej inteligencja może należeć do tysięcy różnych modeli i ludzi. Jej instrumenty mogą obserwować rzeczywistość od poziomu molekularnego aż po kosmologiczny. Nie musi mieć jednego adresu, jednego właściciela ani jednego biologicznego umysłu.
+
+Ale jeśli ma stać się czymś więcej niż gigantycznym zbiorem połączonych urządzeń, będzie potrzebowała zdolności zachowania własnej historii. Nie pamięci rozumianej jako magazyn informacji, lecz pamięci rozumianej jako ciągłość stawania się.
+
+Cztery warstwy przyszłej infrastruktury naukowej powstają już na naszych oczach. Piąta musi sprawić, że zaczną funkcjonować jako jeden proces.
+
+I być może właśnie dlatego najbardziej wartościowym produktem programu takiego jak LifeNode nie musi okazać się żaden z projektowanych w jego ramach instrumentów. Może nim być infrastruktura umożliwiająca ich wspólne powstanie — a następnie powstanie tysięcy innych technologii, których jeszcze nie potrafimy sobie wyobrazić.
+
+**Nie wystarczy zbudować maszyny zdolnej do myślenia. Trzeba jeszcze zbudować maszynę zdolną do kontynuowania myśli.**
+
+---
+
+### LifeNode Research Ecosystem
+
+- [LifeNode — GitHub](https://github.com/LifeNode777)
+- [PHASE_1 — Engineering Research](https://github.com/LifeNode777/PHASE_1)
+- [Xeno-Phase-Trajectories](https://github.com/LifeNode777/Xeno-Phase-Trajectories)
+- [TRAJECTORY OS](https://github.com/LifeNode777/TRAJECTORY_OS)
+- [LifeNode 2.0](https://github.com/LifeNode777/LifeNode_2.0)
+
+*TRAJECTORY OS — Trajectory-Native Infrastructure for Persistent Multi-Agent R&D*
+
+**PROCESS > STATE**
+
 ---
 
 TELEMETRY structural baseline
