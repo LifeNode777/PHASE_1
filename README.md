@@ -1,3 +1,26 @@
+## LifeNode PHASE 1 Whitepaper ☄️
+
+The **Engineering Atlas** introduces PHASE 1, the engineering research programme of LifeNode. It translates the principle **Process > State** into a question that can be tested at each stage of an instrument: **which features of a living signal’s history survive when it passes from one physical medium to another, and how can we measure what is preserved, distorted or lost?**
+
+![PHASE 1 WHITEPAPER AD](img/Following_living_signal.png)
+
+The whitepaper connects eight independently testable modules into one research architecture:
+
+- **Mathematical validation — Zero-Build (G).** Tests on known waveforms and controlled imitations establish whether a proposed measure can distinguish a target pattern before it is applied to biological recordings.
+- **Two sensing routes — Bio-electric and Chemical–Optical Transduction (A, B).** One route follows weak electrical rhythms from living material. The other asks whether a porous coating can translate a chemical event into a measurable shift in light while preserving the timing of the exposure.
+- **Pattern recognition, memory and protection — Metasurface, Q-Core and ASCALON (H, C, E).** An optional optical stage compares incoming waves with reference shapes. The proposed diamond memory asks whether two signals that reach the same endpoint can leave distinguishable traces. ASCALON tests whether a physical filter can interrupt a corrupted signal before it is written.
+- **Living interfaces and scale — UNIT 02 and Living Walls (D, F).** A biohybrid interface explores how living material responds to the returning signal. The habitat branch asks which effects measured in a small material sample persist across an entire wall panel.
+
+Each module pairs its proposed mechanism with a deciding experiment. The closing chapter, **The Swarm and the Consortium**, identifies what independent contributors can reproduce with open data, where specialist laboratories become necessary, and how published negative results can redirect the programme before a larger build.
+
+**Krzysztof Baran · LifeNode Research Collective · 28 November 2026 · CC BY-NC-SA 4.0**
+
+[Read the illustrated PHASE 1 Engineering Atlas (PDF)](https://github.com/LifeNode777/PHASE_1/blob/main/LifeNode_PHASE_1_Engineering_Atlas.pdf)
+
+---
+---
+
+
 🪓 TRAJECTORY OS FOR NEW WORLD 🛸 
 ![Old_World_New_World](img/Old_World_New_World.png)
 
