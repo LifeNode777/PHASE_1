@@ -1,5 +1,249 @@
 # THE ARCHITECTURE OF DISCOVERY IS CHANGING
-## Globalny raport o przemianach nauki, technologii i cywilizacji | Październik–listopad 2026
+## Globalny raport o przemianach nauki, technologii i cywilizacji
+
+---
+
+# MONTHLY UPDATE 01 — THE INTEGRATION PROBLEM IS NO LONGER THEORETICAL
+
+## Global Research Intelligence Report | 8 November – 11 December 2026
+
+**LifeNode Research Observatory — Monthly Analysis**  
+**Reporting period:** 8 November – 11 December 2026  
+**Publication date:** 12 December 2026  
+**Continuation of:** *The Architecture of Discovery Is Changing*
+
+## EXECUTIVE SUMMARY — CZTERY WARSTWY PRZYSZŁEJ NAUKI I JEDEN NIEROZWIĄZANY PROBLEM
+
+W poprzednim raporcie postawiono tezę, że współczesna nauka stopniowo przechodzi od produkowania pojedynczych rezultatów do organizowania długotrwałych, weryfikowalnych procesów odkrywania. Kolejny miesiąc przyniósł nowe dowody na rozwój komponentów tej infrastruktury, ale również bardziej konkretne informacje o ograniczeniach, których nie rozwiązuje sam wzrost możliwości sztucznej inteligencji.
+
+W listopadzie zaobserwowano równoległy rozwój czterech warstw technologicznych: rekonfigurowalnych architektur obliczeniowych, wyspecjalizowanych modeli AI, rozproszonej infrastruktury naukowej oraz instrumentów oceny zdolności poznawczych autonomicznych agentów. Żaden z tych kierunków nie jest całkowicie nowy. Istotna jest ich jednoczesna intensyfikacja i rosnąca możliwość łączenia w złożone środowiska badawcze.
+
+Najważniejsze wydarzenia obejmują dostarczenie adaptacyjnych akceleratorów Maverick-2 do Los Alamos National Laboratory, uruchomienie NVIDIA Nemotron for Science, rozbudowę infrastruktury agentowej Argonne National Laboratory oraz publikację OpenResearch Intelligence Index, oceniającego systemy AI w zadaniach badawczych.
+
+Równolegle GitHub przedstawił Agent Host Protocol, umożliwiający zachowywanie ciągłości sesji agentów pomiędzy aplikacjami i urządzeniami. Badania *Monitoring the Paper Machine* dostarczyły natomiast ilościowych dowodów na narastające problemy odtwarzalności nauki zależnej od szybko zmieniających się modeli AI.
+
+Powstaje zasadnicza asymetria: **możliwości generowania, wykonywania i rozpowszechniania pracy badawczej rozwijają się szybciej niż infrastruktura pozwalająca zachować jej pełną ciągłość epistemiczną.**
+
+To nie jest już wyłącznie hipotetyczny problem przyszłej dekady. Jego konkretne przejawy występują w istniejących repozytoriach, laboratoriach i systemach agentowych.
+
+## 1. CZTERY WARSTWY — OD ADAPTOWALNEJ MATERII DO OCENY INTELIGENCJI
+
+### Warstwa I: Adaptowalna architektura obliczeniowa
+
+16 listopada NextSilicon poinformował o dostarczeniu czterech akceleratorów Maverick-2 do Los Alamos National Laboratory. Systemy trafiły do środowiska testowego Darwin, gdzie będą oceniane pod kątem wykonywania rzeczywistych obciążeń naukowych.
+
+Architektura Intelligent Compute Architecture wykorzystuje rekonfigurowalny przepływ danych, pozwalający dostosowywać organizację zasobów sprzętowych do charakteru uruchomionego programu. Oznacza to częściowe odwrócenie tradycyjnej relacji, w której oprogramowanie musi zostać zoptymalizowane pod określoną, stosunkowo sztywną architekturę procesora.
+
+Technologia pozostaje przedmiotem testów, a deklaracje wydajnościowe producenta wymagają niezależnego potwierdzenia. Kierunek rozwoju jest jednak istotny: sprzęt coraz częściej projektuje się jako adaptacyjny uczestnik procesu obliczeniowego.
+
+Źródło: [NextSilicon / HPCwire — Maverick-2 at Los Alamos](https://www.hpcwire.com/off-the-wire/nextsilicon-delivers-maverick-2-accelerator-to-advance-reconfigurable-computing-at-los-alamos/)
+
+### Warstwa II: Wyspecjalizowane modele naukowe
+
+16 listopada NVIDIA zaprezentowała Nemotron for Science, łączący otwarte modele, wyspecjalizowane dane oraz procedury adaptowania modeli do konkretnych dziedzin badań. Projekt umożliwia tworzenie agentów naukowych wykorzystujących wyspecjalizowane narzędzia obliczeniowe.
+
+W przeciwieństwie do koncepcji jednego uniwersalnego modelu rozwiązującego wszystkie problemy, rozwój wyspecjalizowanej infrastruktury sugeruje przyszłość opartą na heterogenicznych zespołach modeli o różnych kompetencjach.
+
+Takie rozwiązania wymagają jednak mechanizmów koordynacji. Kompetencja pojedynczego modelu nie gwarantuje prawidłowej współpracy całego zespołu, a poprawność lokalnego wyniku nie przesądza o wiarygodności globalnego procesu badawczego.
+
+Źródło: [NVIDIA — Nemotron for Science](https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents)
+
+### Warstwa III: Rozproszona infrastruktura eksperymentalna
+
+18 listopada Argonne National Laboratory opisało rozbudowę ALCF Inference Service za pomocą systemu Tara, zwiększającego dostępną pamięć GPU około stukrotnie. Infrastruktura wspiera między innymi ChemGraph, środowisko wykorzystujące agentów AI do organizacji obliczeń z zakresu chemii i materiałoznawstwa.
+
+Rozwój tego rodzaju platform przesuwa AI z poziomu samodzielnego narzędzia analitycznego do roli komponentu większego środowiska naukowego, w którym modele współpracują z symulatorami, aparaturą i infrastrukturą obliczeniową.
+
+Nie oznacza to jeszcze autonomicznego prowadzenia całego procesu odkrywania. Pokazuje jednak, że wieloagentowe środowiska naukowe przestają być wyłącznie demonstracjami programistycznymi.
+
+Źródło: [Argonne — Expanding Scientific Computing Resources for the Genesis Mission](https://www.anl.gov/article/argonne-expands-scientific-computing-resources-for-does-genesis-mission)
+
+### Warstwa IV: Instrumenty oceny zdolności badawczych agentów
+
+20 listopada alphaXiv przedstawił OpenResearch Intelligence Index, łączący ocenę zdolności naukowych, dotrenowywania modeli oraz wyszukiwania literatury w jeden wskaźnik badający kompetencje agentów do prowadzenia pracy badawczej.
+
+To istotna zmiana względem benchmarków koncentrujących się przede wszystkim na jakości pojedynczej odpowiedzi. Przedmiotem oceny zaczyna być zdolność realizacji złożonych zadań, w których agent musi wykonać sekwencję działań i wykorzystać narzędzia zewnętrzne.
+
+Wyniki pozostają zależne od konstrukcji benchmarku, środowiska wykonawczego i sposobu doboru zadań. Nie istnieje również podstawa do utożsamiania wysokiego wyniku z ogólną zdolnością autonomicznego prowadzenia nauki.
+
+Źródło: [alphaXiv — OpenResearch Intelligence Index](https://www.alphaxiv.org/blog/introducing-openresearch-intelligence-index)
+
+### Problem integracji
+
+Te cztery warstwy rozwijają się równocześnie, ale ich wzajemne połączenie nie tworzy automatycznie spójnego systemu poznawczego.
+
+Adaptacyjny procesor nie zna historii hipotezy, której obliczenia wykonuje. Wyspecjalizowany model nie musi rozumieć pełnego kontekstu eksperymentu. Rozproszona infrastruktura nie gwarantuje zachowania zależności pomiędzy wynikami, a benchmark nie odpowiada na pytanie, czy proces badawczy pozostanie weryfikowalny po wymianie jego uczestników.
+
+**Piąta warstwa przyszłej infrastruktury naukowej musi umożliwiać zachowanie historii, zależności, warunków walidacji i odpowiedzialności pomiędzy komponentami.**
+
+Właśnie w tej przestrzeni projektowej znajduje się koncepcja TRAJECTORY OS.
+
+## 2. OD ODKRYCIA PRZEZ AI DO NIEZALEŻNEJ WERYFIKACJI
+
+Listopad dostarczył również kolejnych przykładów sztucznej inteligencji uczestniczącej w rozwiązywaniu rzeczywistych problemów naukowych.
+
+17 listopada Anthropic opublikował opis prac, w których Claude Fable 5.2 uczestniczył w rozwiązaniu dwóch otwartych problemów teoretycznej fizyki czarnych dziur. W jednym przypadku system przeprowadził złożone obliczenia dotyczące przejścia Hawkinga–Page’a, natomiast w drugim wykorzystał powiązania między różnymi dziedzinami matematyki do uzyskania ścisłego wyniku w metodzie modular bootstrap.
+
+W części prac zastosowano formalną weryfikację w Lean, a wyniki zostały przeanalizowane przez fizyków. Nie oznacza to rozstrzygnięcia problemu grawitacji kwantowej ani dowodu uniwersalnej autonomii naukowej AI. Pokazuje jednak, że systemy wieloagentowe zaczynają uczestniczyć w procesach prowadzących do nowych, matematycznie sprawdzalnych rezultatów.
+
+19 listopada NASA przedstawiła z kolei nową metodę poszukiwania pulsarów w archiwalnych danych teleskopu Fermi. Badacze wykorzystali algorytmy kratowe znane z kryptografii, przekształcając problem astronomiczny w zadanie geometryczne o znacznie korzystniejszej złożoności obliczeniowej.
+
+Drugi przykład jest równie ważny jak pierwszy. Postęp naukowy nie musi wynikać z zastosowania większego modelu AI ani potężniejszego komputera. Może wynikać z odkrycia matematycznej reprezentacji, która radykalnie zmienia koszt rozwiązania problemu.
+
+Wspólna lekcja obu wydarzeń dotyczy organizacji procesu odkrywania: istotna staje się zdolność łączenia kompetencji, metod i zasobów pochodzących z różnych dziedzin, przy zachowaniu możliwości sprawdzenia końcowego rezultatu.
+
+Źródła: [Anthropic — Claude and Black Hole Physics](https://www.anthropic.com/research/claude-black-hole-physics) · [NASA — Fermi Data Powers New Pulsar Discovery Method](https://science.nasa.gov/open-science/fermi-data-pulsar-discovery/)
+
+## 3. PAPER MACHINE — PRZYSPIESZENIE NAUKI UJAWNIA PROBLEM JEJ PAMIĘCI
+
+Jedną z najważniejszych publikacji monitorowanego okresu jest *Monitoring the Paper Machine: AI Research in the Age of Acceleration*, przygotowana przez Takashiego Ishidę i współautorów.
+
+Badacze przeanalizowali 143 936 publikacji konferencyjnych z jedenastu najważniejszych konferencji AI oraz powiązane z nimi repozytoria GitHub. Uzyskane wyniki pokazują zarówno postępującą automatyzację pracy badawczej, jak i problemy związane z jej odtwarzalnością.
+
+Szczególnie istotny jest problem zależności publikacji od zamkniętych modeli udostępnianych przez API. W analizowanej grupie artykułów z 2025 roku 14,3% zależało od modeli, których wycofanie zostało już zapowiedziane, a 5,0% od modeli, których dostępność zakończono, według stanu na lipiec 2026.
+
+Oznacza to, że część eksperymentów może utracić możliwość bezpośredniej reprodukcji jeszcze zanim zakończy się ich standardowy cykl publikacyjny.
+
+Badanie zidentyfikowało również rosnący udział agentów programistycznych w historii zmian repozytoriów naukowych oraz pierwsze oznaki szerszego uczestnictwa niezależnych badaczy w publikowaniu wyników.
+
+Powstaje jednak paradoks: infrastruktura umożliwiająca zwiększanie produktywności naukowej może jednocześnie zwiększać zależność badań od komponentów, nad którymi ich autorzy nie mają pełnej kontroli.
+
+Samo przechowywanie publikacji, kodu i danych nie wystarcza do rozwiązania tego problemu. Potrzebne staje się zachowanie informacji o użytych modelach, ich wersjach, parametrach, wykonanych operacjach, rezultatach pośrednich i zależnościach eksperymentalnych.
+
+**Wraz z przyspieszeniem produkcji wiedzy rośnie znaczenie infrastruktury pozwalającej odtworzyć sposób jej powstania.**
+
+Publikacja nie potwierdza skuteczności koncepcji LifeNode ani TRAJECTORY OS. Dostarcza jednak niezależnych danych empirycznych dotyczących problemów, do których rozwiązania projektowana jest infrastruktura trajectory-native.
+
+Źródło: [Monitoring the Paper Machine — alphaXiv](https://www.alphaxiv.org/abs/2611.paper-machine) · [Omówienie autorów i dane](https://ishida-lab.github.io/blog_papermachine.html)
+
+## 4. AGENT HOST PROTOCOL — CIĄGŁOŚĆ SESJI NIE JEST CIĄGŁOŚCIĄ WIEDZY
+
+17 listopada GitHub przedstawił Agent Host Protocol, otwarty protokół umożliwiający kontynuowanie sesji agentów pomiędzy różnymi aplikacjami, urządzeniami i środowiskami wykonawczymi.
+
+Rozwiązanie oddziela cykl życia sesji od cyklu życia konkretnego interfejsu. Agent może kontynuować pracę pomimo zmiany aplikacji, a mechanizmy komunikacyjne pozwalają klientom synchronizować stan i obsługiwać ponowne połączenia.
+
+To istotny krok w kierunku infrastruktury wieloagentowej niezależnej od jednego urządzenia.
+
+Jednocześnie ujawnia się ważne rozróżnienie architektoniczne. Ciągłość sesji wykonawczej nie jest równoznaczna z ciągłością epistemiczną programu badawczego.
+
+System może prawidłowo zachować historię rozmowy i wykonanych poleceń, ale nie musi potrafić ustalić, które hipotezy zostały obalone, które wyniki wymagają ponownego sprawdzenia ani jakie konsekwencje zmiana jednego założenia ma dla innych eksperymentów.
+
+W tym miejscu pojawia się potencjalna rola TRAJECTORY OS jako warstwy nadrzędnej wobec istniejących środowisk wykonawczych.
+
+Nie musi ona zastępować protokołów takich jak AHP. Mogłaby wykorzystywać ich możliwości, jednocześnie zarządzając trwałą historią procesu badawczego, jego kontraktami, zależnościami i statusami walidacyjnymi.
+
+Kompatybilność takiego rozwiązania pozostaje hipotezą inżynieryjną wymagającą implementacji i testów.
+
+Źródło: [GitHub Engineering — Building the Agent Host Protocol](https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)
+
+## 5. FIZYKA — GWARANCJE DYNAMIKI, KWANTOWE ZASOBY I WIELOSKALOWE OBSERWACJE
+
+20 listopada MIT przedstawił podejście do uczenia modeli chaotycznych układów dynamicznych, w którym ograniczoność trajektorii jest wymuszana konstrukcyjnie, zamiast stanowić jedynie cel funkcji straty.
+
+Metoda wykorzystuje wyuczoną funkcję podobną do energii oraz warstwę projekcyjną, narzucającą określone warunki dyssypacji. Pozwala to matematycznie zagwarantować, że prognozowana trajektoria pozostaje ograniczona.
+
+Nie jest to gwarancja prawidłowej rekonstrukcji wszystkich właściwości układu ani dokładności długoterminowej prognozy. Jest jednak przykładem projektowania modeli AI wokół formalnie określonych właściwości dynamiki.
+
+W innym obszarze Google Quantum AI opublikowało 19 listopada wyniki eksperymentów dotyczących kontekstualności kwantowej. W specjalnie skonstruowanym zadaniu procesor osiągnął skuteczność 98,3%, przekraczając klasyczną granicę 88,9%. Eksperyment obejmował układy sięgające 105 kubitów i badał konkretną właściwość mechaniki kwantowej, nie uniwersalną przewagę obliczeń kwantowych.
+
+Równolegle ESA wybrała Plasma Observatory, planowaną misję wykorzystującą siedem skoordynowanych statków kosmicznych do obserwacji dynamiki plazmy w ziemskiej magnetosferze. Jej architektura wynika bezpośrednio z potrzeby jednoczesnego badania procesów zachodzących w różnych skalach przestrzennych i czasowych.
+
+Te wydarzenia reprezentują trzy odrębne kierunki: projektowanie formalnych ograniczeń dynamiki modeli, identyfikowanie fizycznych zasobów realizujących funkcje obliczeniowe oraz budowanie instrumentów zdolnych do obserwowania wieloskalowej ewolucji układów.
+
+Nie stanowią dowodu wspólnej teorii ani potwierdzenia ontologii procesowej. Pokazują jednak praktyczne znaczenie metod, których przedmiotem są trajektorie, transformacje i relacje między skalami.
+
+Źródła: [MIT — Physically Consistent AI Models of Chaotic Systems](https://lids.mit.edu/news/new-approach-enables-physically-consistent-ai-models-of-chaotic-systems) · [Google Quantum AI — Quantum Contextuality at Scale](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale/) · [ESA — Plasma Observatory](https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe)
+
+## 6. OPEN SOURCE I KULTURA — OD GENEROWANIA OBRAZÓW DO KONTROLOWANIA PRODUKCJI
+
+Monitorowany okres przyniósł również istotne zmiany w infrastrukturze twórczości cyfrowej.
+
+10 listopada Blender Foundation udostępniła Blender 5.3, rozwijając między innymi natywne wsparcie dla Gaussian Splatting, narzędzia renderowania i montażu oraz możliwości otwartego środowiska produkcji 3D.
+
+8 grudnia Google zaprezentowało Nano Banana 3, którego jednym z głównych kierunków rozwoju jest precyzyjna edycja elementów obrazu, w tym rozdzielanie wygenerowanych kompozycji na edytowalne warstwy. Google przedstawiło również funkcję przekształcania notatek w komiksy.
+
+Obie technologie reprezentują odmienne modele tworzenia: otwarte środowisko produkcyjne oraz generatywny system oferujący coraz większą kontrolę nad edycją. Istotna jest sama zmiana kierunku rozwoju — od wygenerowania pojedynczego obrazu do zarządzania wieloetapowym procesem twórczym.
+
+Dla niezależnych projektów takich jak TOKIO DRIFT ’44 największe znaczenie mają powtarzalność postaci, kontrola kompozycji, spójność między kadrami oraz możliwość zachowywania historii zmian.
+
+Kwestie te są pokrewne problemom infrastruktury badawczej, choć wymagają innych kryteriów jakości. Odtwarzalność eksperymentu naukowego i ciągłość narracyjna komiksu nie są tym samym, lecz obie zależą od zachowania relacji pomiędzy kolejnymi etapami pracy.
+
+Rozwój narzędzi generatywnych nie eliminuje również problemów autorstwa, pochodzenia materiałów i praw do ich dalszego wykorzystania. W listopadzie Creative Commons kontynuowało prace nad CC Signals, mechanizmem mającym zwiększać przejrzystość i wzajemność w wykorzystaniu otwartych zasobów przez systemy AI.
+
+Źródła: [Blender 5.3](https://www.blender.org/releases/5-3/) · [Google — Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [Creative Commons — CC Signals](https://creativecommons.org/2026/11/16/advancing-cc-signals-preparing-for-public-alpha-testing-in-2027/)
+
+## 7. LIFENODE — OD INTERDYSCYPLINARNEJ KONCEPCJI DO PROBLEMU INTEGRACJI
+
+Rozwój LifeNode w monitorowanym okresie dostarcza konkretnego kontekstu dla opisywanych przemian. Program łączy kilka linii badawczych o różnych metodach, instrumentach i poziomach dojrzałości, a zarazem ujawnia trudności związane z zarządzaniem ich wspólną historią.
+
+**PHASE_1 / MODULE G** pozostaje przykładem znaczenia kontraktów eksperymentalnych, kontroli negatywnych oraz jawnego zachowywania rezultatów FAIL. Tego rodzaju praktyki nie potwierdzają automatycznie poprawności teorii, ale zwiększają możliwość niezależnej oceny historii jej testowania.
+
+**MODULE H** rozwija koncepcje fizycznego przetwarzania informacji z wykorzystaniem struktur fotonicznych. Rosnące zainteresowanie adaptowalnym sprzętem i analogowymi operatorami stanowi istotny kontekst technologiczny. Konkretne parametry i przewagi proponowanego rozwiązania nadal wymagają walidacji eksperymentalnej.
+
+**XENO-PHASE-TRAJECTORIES** przeszedł w listopadzie kolejne etapy organizacji środowiska testowego, w tym uruchomienie GitHub Actions, rozwój oddzielnych linii detektora oraz otwarcie Track A jako dodatkowej przestrzeni eksperymentalnej. Istotne pozostaje rozdzielenie infrastruktury wykonawczej od rzeczywistych wyników walidacyjnych.
+
+Status Gate 0 — CLOSED / PARTIALLY REPRODUCED — nie powinien być interpretowany jako pełna niezależna reprodukcja. Gate 1 Blind Onset również nie może być uznawany za zaliczony bez wykonania wymaganych testów. Rozwój narzędzi i dokumentacji nie zmienia automatycznie statusu dowodowego eksperymentu.
+
+**TRAJECTORY OS** pozostaje koncepcją infrastrukturalną, której proponowany zakres obejmuje trwałą historię eksperymentów, kontrakty wykonawcze, zastępowanie agentów, mechanizmy replay oraz niezależną kontrolę integralności procesu.
+
+Najważniejsze rozróżnienie dotyczy tutaj dojrzałości metodologii i dojrzałości implementacji. LifeNode dostarcza udokumentowanych praktyk badawczych, które mogą posłużyć jako materiał do zaprojektowania systemu. Nie oznacza to, że zintegrowany system operacyjny został już zbudowany.
+
+**Cosmic BioEngineering oraz TOKIO DRIFT ’44** pozostają odpowiednio badawczą i narracyjną przestrzenią rozwijania konsekwencji szerszego paradygmatu LifeNode. Ich rola nie zastępuje technicznej weryfikacji, ale pozwala eksplorować ograniczenia i możliwe zastosowania technologii w różnych skalach.
+
+Wszystkie te komponenty ujawniają jeden wspólny problem: jak rozwijać wiele niezależnych trajektorii, zachowując możliwość rozpoznania ich zależności, statusów epistemicznych i historii transformacji.
+
+## 8. NAJWAŻNIEJSZE PYTANIA NA KOLEJNY ETAP
+
+| Obszar | Krytyczne pytanie | Przykładowy sprawdzian |
+|---|---|---|
+| Adaptowalny sprzęt | Czy rekonfiguracja przynosi rzeczywistą przewagę dla określonego zadania? | Niezależny benchmark wydajności i kosztu energetycznego |
+| Agenci naukowi | Czy model potrafi uczestniczyć w odkryciu, a nie tylko odtworzyć rozwiązanie? | Nowe zadania, ukryte dane i niezależna ocena rezultatu |
+| Rozproszona infrastruktura | Czy eksperyment zachowuje ciągłość po zmianie środowiska wykonawczego? | Kontrolowane przeniesienie zadania z pełnym rejestrem artefaktów |
+| TRAJECTORY OS | Czy proces zachowuje historię mimo zastąpienia agenta? | CREATE → EXECUTE → HAND OFF → REPLAY, z zachowanym FAIL |
+| XPT / VoidProbe | Czy detektor rozpoznaje przejście wyłącznie na podstawie obserwowalnej trajektorii? | Blind Onset, null models, kontrola przecieku informacji |
+| Open Science | Czy publiczna dokumentacja umożliwia rzeczywistą reprodukcję? | Niezależne wykonanie procedury z zachowaniem oryginalnego kontraktu |
+| Twórczość cyfrowa | Czy automatyzacja umożliwia zachowanie spójności procesu artystycznego? | Powtarzalność postaci, scen i edycji przy zmianie narzędzi |
+
+Nie wszystkie te sprawdziany należą do jednego programu eksperymentalnego. Ich zestawienie służy wyznaczeniu wspólnej przestrzeni problemów infrastrukturalnych.
+
+## 9. KONKLUZJA — NAUKA ZYSKUJE NOWE KOMPONENTY SZYBCIEJ NIŻ WSPÓLNY SYSTEM
+
+Poprzedni raport wskazywał, że zmienia się architektura odkrywania. Aktualizacja listopadowo-grudniowa pozwala doprecyzować tę tezę.
+
+Nie obserwujemy jeszcze powstania jednego autonomicznego systemu naukowego. Obserwujemy natomiast rozwój jego potencjalnych komponentów: adaptowalnych procesorów, wyspecjalizowanych inteligencji, rozproszonych środowisk wykonawczych, instrumentów oceny agentów oraz metod formalnego ograniczania i weryfikowania dynamiki modeli.
+
+Jednocześnie nowe badania metanaukowe pokazują, że przyspieszenie produkcji wiedzy może zwiększać problemy związane z jej odtwarzalnością i nadzorem.
+
+Nie wystarczy już pytać, jak inteligentne staną się modele AI. Trzeba również pytać, jak zachować historię ich współpracy, jak rozstrzygać sprzeczne wyniki, jak kontrolować propagację błędnych założeń oraz jak zapewnić ciągłość wieloletniego procesu, kiedy zmieniają się jego uczestnicy i infrastruktura.
+
+Z tego punktu widzenia znaczenie TRAJECTORY OS nie polega na propozycji zastąpienia istniejących systemów agentowych, lecz na próbie zaprojektowania warstwy, której podstawową jednostką jest trwała, weryfikowalna trajektoria badawcza.
+
+To nadal propozycja wymagająca implementacji i niezależnego sprawdzenia. Jednak problem, do którego się odnosi, znajduje coraz bardziej konkretne odzwierciedlenie w publicznych badaniach i istniejącej infrastrukturze.
+
+**W przyszłej nauce ograniczeniem może okazać się nie zdolność generowania nowych odkryć, lecz zdolność zachowania, weryfikowania i kontynuowania procesu, który do nich prowadzi.**
+
+Cztery warstwy infrastruktury rozwijają się równocześnie. Piąta musi umożliwić ich współdziałanie w jednym trwałym procesie.
+
+**PROCESS > STATE. EVIDENCE > DECLARATION. TRAJECTORY > SNAPSHOT.**
+
+---
+
+### METHODOLOGICAL NOTE
+
+Niniejsza aktualizacja kontynuuje raport z 7 listopada 2026 roku. Opiera się na wybranych publikacjach naukowych, komunikatach instytucjonalnych, publicznych opisach technologii i dokumentacji LifeNode, analizowanych w okresie 8 listopada – 11 grudnia 2026.
+
+Wyniki eksperymentalne, publikacje przedrecenzyjne, deklaracje producentów, demonstracje techniczne i hipotezy integracyjne traktowane są jako odrębne kategorie dowodowe. Materiał nie stanowi kompletnego ani reprezentatywnego przeglądu wszystkich wydarzeń naukowych na świecie.
+
+Informacje o stanie prac LifeNode pochodzą z dokumentacji i historii projektu. Statusy eksperymentalne należy weryfikować w ich właściwych rejestrach. Opisane wydarzenia zewnętrzne nie stanowią niezależnej walidacji teorii ani architektury LifeNode.
+
+**LifeNode — Global Research Intelligence Report**  
+**Monthly Update 01 — 12 December 2026**
+
+[PHASE_1](https://github.com/LifeNode777/PHASE_1) · [Xeno-Phase-Trajectories](https://github.com/LifeNode777/Xeno-Phase-Trajectories) · [TRAJECTORY OS](https://github.com/LifeNode777/TRAJECTORY_OS) · [LifeNode Research Ecosystem](https://github.com/LifeNode777)
+
+---
+
+Październik–listopad 2026
 
 ![architecture_of_discovery_is_changing](../img/architecture_of_discovery_is_changing.png)
 
