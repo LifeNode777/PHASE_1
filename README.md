@@ -1,3 +1,20 @@
+## 🧿 December 20, 2026 — When the Experiment Changes the Theory
+
+Today, two AI systems approached the same research programme from different perspectives. Qwen worked on implementation, numerical experiments and reproducibility. GPT examined the architecture, challenged interpretations and audited the resulting evidence. A human researcher coordinated both.
+
+The outcome was mixed and scientifically useful. Module H passed its revised numerical Gate 1 according to the executor’s report. Module G detected consistent directional structure across nine ECG recordings, while two central hypotheses concerning the unification of geometric measurements failed across all nine.
+
+The cross-audit also uncovered an overwritten experimental artifact and exposed limitations in the interpretation of positive results.
+
+Perhaps the most important lesson was that **the existence of structure, its stability, the universality of its mathematical description and its predictive power are four separate scientific questions.**
+
+The session also became an early practical case study of TRAJECTORY OS — preserving the process of discovery across different intelligences, including their mistakes.
+
+**[→ Read the full experimental report, results and cross-audit — What Survived the Audit?](./docs/PHASE_1_2026-12-20_G_H_AUDIT.md)**
+
+---
+---
+
 ## LifeNode PHASE 1 Whitepaper ☄️
 
 The **Engineering Atlas** introduces PHASE 1, the engineering research programme of LifeNode. It translates the principle **Process > State** into a question that can be tested at each stage of an instrument: **which features of a living signal’s history survive when it passes from one physical medium to another, and how can we measure what is preserved, distorted or lost?**
