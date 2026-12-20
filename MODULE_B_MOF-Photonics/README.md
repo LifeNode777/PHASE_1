@@ -1,5 +1,7 @@
 # MODULE B — CHEMICAL-OPTICAL TRANSDUCTION (LINE 2, MOF)
 
+![LifeNode_Material_Science_Department](img/LifeNode_Material_Science_Department.png)
+
 **Status:** TRL 2 → 4 · **Critical path:** root parallel to A · **Enables:** C, E
 
 Module B is the "clean" transduction line of the LifeNode architecture:
