@@ -1,5 +1,5 @@
 # From Molecular Sieves to Processual Matter
-
+![THE_TWO_LEAVES](../img/THE_TWO_LEAVES.png)
 ## Metal–Organic Frameworks as Candidate Substrates for Physical Information Processing
 
 **LifeNode Research Collective · PHASE_1 · Module B · 20 December 2026**  
@@ -22,7 +22,7 @@ Early LifeNode sketches explored whether a metal–organic framework (MOF) could
 The January 2026 EDEN integration notes divided those functions among materials. MOF-74(Zn) would respond to chemical exposure. UiO-66(Zr) and MIL-125(Ti) appeared in proposals for the local environment of the core. DUT-8(Ni) would carry a structural trace associated with *Ax_Reflection*, the project's term for retaining consequences of earlier events. Diamond nitrogen-vacancy (NV) centers would provide a spin interface. These assignments record design intent. Each requires evidence under the conditions of its intended use.
 
 The [4 August specification](../SPEC.md) gave Line 2 a concrete input, ethylene, and a proposed optical route. A MOF-525 pre-filter precedes a Zn-MOF-74 sensing layer. A polished D-shaped fiber samples the coating through its evanescent field. Changes in optical phase would feed a photonic stage and eventually a spin interface. DUT-8(Ni) supplies a candidate memory layer. The specification also proposes rubidium vapor for nonlinear propagation and a connection to Module E.
-
+![THE_MATERIAL_THAT_LISTENS](../img/THE_MATERIAL_THAT_LISTENS.png)
 The August design made the hardware easier to discuss. It left one question difficult to answer. **What information must reach the far end for the transduction to count as successful?** Detecting a gas, measuring a dose, recognizing a rhythm and reconstructing a waveform impose increasingly demanding and sometimes different requirements on the instrument.
 
 ## 2. What the experiments establish
@@ -54,7 +54,7 @@ Start with a reference fiber and a fiber carrying only the sensing film. Measure
 ### 2.4 A MOF can change what an NV sensor can observe
 
 In a nanoscale nuclear magnetic resonance experiment, researchers used a UiO-66 layer on diamond to restrict molecular diffusion near shallow NV centers. They detected a phosphorus-31 signal from confined trimethyl phosphate [6]. Confinement gave the molecules more time in the detection volume.
-
+![THE_DIAMOND_AND_THE_CAGE](../img/THE_DIAMOND_AND_THE_CAGE.png)
 This is a particularly useful precedent for LifeNode because it assigns the material a precise role in time. The framework changes the dynamics of the sample to bring them within reach of the instrument. The measured observable was a nuclear magnetic resonance signal. The experiment leaves the proposed optical phase-to-spin write mechanism unresolved.
 
 There is a price to this form of observation. Slowing a molecule can improve detectability while changing the dynamics one hoped to observe. For each B–C experiment, specify which features may change and which must survive.
@@ -62,7 +62,7 @@ There is a price to this form of observation. Slowing a molecule can improve det
 ### 2.5 A transition can contain information absent from its endpoints
 
 In July 2026, Banu and colleagues reported the formation of a photoinduced hidden state in a MOF [7]. With six-femtosecond laser pulses, time-resolved reflectance measurements revealed spectral changes associated with a new absorption band within about 30 femtoseconds. The authors combined spectroscopy and calculations to identify a short-lived intermediate with alternating stronger and weaker electronic bonds, a bond-order wave. Small atomic displacements followed. Calculations suggested that the resulting state may be polar.
-
+![THIRTY_FEMTOSECONDS](../img/THIRTY_FEMTOSECONDS.png)
 **Thirty femtoseconds describes formation.** Retention requires a separate measurement of how the response evolves after excitation. The study also gives no basis for assigning the same mechanism to MOF-525, Zn-MOF-74 or DUT-8(Ni) in the proposed stack.
 
 The immediate lesson for Module B concerns measurement. If the relevant change occurs between two observations, endpoint measurements may conceal the mechanism. If the probe itself drives a transition, the experiment may record the history of illumination as well as the history of gas exposure. These are distinct ways an instrument can misrepresent a process.
@@ -80,7 +80,7 @@ c_{\mathrm{command}}(t) \rightarrow c_{\mathrm{film}}(t)
 $$
 
 Here the commanded concentration may differ from the concentration at the film. The internal state $x$ may include guest loading, conformation and temperature. The effective modal index determines the optical phase for a fixed path length. The recorded output $y$ also includes the detector response and processing. Probe illumination can act directly on $x$.
-
+![THE_TRIAL_OF_MATTER](../img/THE_TRIAL_OF_MATTER.png)
 This model suggests two distinct tests.
 
 - **Transmission during exposure.** Give an observer access to the optical trace during the event. Can the observer recover a feature such as the interval between pulses?
@@ -105,7 +105,7 @@ The December work in Module G motivates this separation. A positive result under
 ## 4. A first experiment that can change the design
 
 ### 4.1 Choose a history that defeats a trivial explanation
-
+![SIX_PULSES_TWO_HISTORIES](../img/SIX_PULSES_TWO_HISTORIES.png)
 Use six equal, non-overlapping ethylene pulses of identical width and amplitude. The following onset times are illustrative, expressed in arbitrary time units. Select the physical time unit from separate characterization of gas delivery and recovery before testing.
 
 | History | Pulse onsets | Intervals |
@@ -165,7 +165,7 @@ Before the confirmatory run, specify the minimum useful effect, sample count, ex
 Preserve negative and inconclusive outcomes separately. A broken reference channel makes a run inconclusive. A valid measurement with enough sensitivity to exclude the minimum useful effect can reject a specific device requirement.
 
 ## 5. Engineering consequences for Line 2
-
+![THE_OBSERVER_LEFT_FINGERPRINTS](../img/THE_OBSERVER_LEFT_FINGERPRINTS.png)
 ### Phase budget and choice of light
 
 For a fixed interaction length $L$ and vacuum wavelength $\lambda$, a first estimate of the optical response is
