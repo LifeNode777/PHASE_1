@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><title>Asymmetric Intelligence Architecture</title><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#172639" stroke-width="1"/></pattern></defs><rect width="1920" height="1080" fill="#060f1c"/><rect width="1920" height="1080" fill="url(#grid)"/>
+<text x="60" y="63" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="43" letter-spacing="1">ASYMMETRIC INTELLIGENCE ARCHITECTURE</text>
+<text x="1860" y="60" text-anchor="end" fill="#b9ccdf" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="24" letter-spacing="0">LifeNode PHASE 1 — Model Division of Labor / v0.1</text>
+<path d="M60 91H1860" fill="none" stroke="#45586b" stroke-width="2" stroke-dasharray="none"/>
+<path d="M60 91h40" fill="none" stroke="#54e4fa" stroke-width="4" stroke-dasharray="none"/>
+<path d="M107 91h40" fill="none" stroke="#f1f6fc" stroke-width="4" stroke-dasharray="none"/>
+<path d="M154 91h40" fill="none" stroke="#c09aff" stroke-width="4" stroke-dasharray="none"/>
+<rect x="700" y="116" width="520" height="93" rx="5" fill="#241f1a" stroke="#ffbd57" stroke-width="2"/>
+<text x="960" y="154" text-anchor="middle" fill="#ffbd57" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="2">HUMAN ANCHOR</text>
+<text x="960" y="187" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="23" letter-spacing="0">Intent · Contract Freeze · Decisions</text>
+<path d="M810 209V238H480V268" fill="none" stroke="#ffbd57" stroke-width="2.5" stroke-dasharray="none"/>
+<path transform="translate(480 271) rotate(90)" d="M0 0L-14 -6V6Z" fill="#ffbd57"/>
+<rect x="150" y="272" width="660" height="292" rx="5" fill="#092433" stroke="#54e4fa" stroke-width="2"/>
+<text x="176" y="323" text-anchor="start" fill="#54e4fa" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="40" letter-spacing="0">GPT</text>
+<text x="783" y="319" text-anchor="end" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="1.2">SYSTEMS ARCHITECT</text>
+<path d="M174 345h612" fill="none" stroke="#54e4fa" stroke-width="1" stroke-dasharray="none"/>
+<path d="M345 365v178" fill="none" stroke="#45586b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M584 365v178" fill="none" stroke="#45586b" stroke-width="1" stroke-dasharray="none"/>
+<text x="172" y="388" text-anchor="start" fill="#54e4fa" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2">INPUTS</text>
+<text x="172" y="427" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Specifications</text>
+<text x="172" y="461" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Contracts</text>
+<text x="172" y="495" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Verdict JSON</text>
+<text x="365" y="388" text-anchor="start" fill="#54e4fa" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2">FUNCTIONS</text>
+<text x="365" y="427" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">System integration</text>
+<text x="365" y="461" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Hypothesis design</text>
+<text x="365" y="495" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Failure propagation</text>
+<text x="365" y="529" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Claim audit</text>
+<text x="602" y="388" text-anchor="start" fill="#54e4fa" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2">OUTPUTS</text>
+<text x="602" y="427" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Proposals</text>
+<text x="602" y="461" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Protocols</text>
+<text x="602" y="495" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Dependency maps</text>
+<path d="M468 569V617" fill="none" stroke="#f1f6fc" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(468 620) rotate(90)" d="M0 0L-14 -6V6Z" fill="#f1f6fc"/>
+<path d="M492 569V617" fill="none" stroke="#f1f6fc" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(492 566) rotate(-90)" d="M0 0L-14 -6V6Z" fill="#f1f6fc"/>
+<path d="M1110 209V238H1440V268" fill="none" stroke="#ffbd57" stroke-width="2.5" stroke-dasharray="none"/>
+<path transform="translate(1440 271) rotate(90)" d="M0 0L-14 -6V6Z" fill="#ffbd57"/>
+<rect x="1110" y="272" width="660" height="292" rx="5" fill="#1c1934" stroke="#c09aff" stroke-width="2"/>
+<text x="1136" y="323" text-anchor="start" fill="#c09aff" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="40" letter-spacing="0">QWEN</text>
+<text x="1743" y="319" text-anchor="end" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="1.2">EXPERIMENTAL ENGINEER</text>
+<path d="M1134 345h612" fill="none" stroke="#c09aff" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1305 365v178" fill="none" stroke="#45586b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1544 365v178" fill="none" stroke="#45586b" stroke-width="1" stroke-dasharray="none"/>
+<text x="1132" y="388" text-anchor="start" fill="#c09aff" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2">INPUTS</text>
+<text x="1132" y="427" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Source code</text>
+<text x="1132" y="461" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Frozen contracts</text>
+<text x="1132" y="495" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Raw outputs</text>
+<text x="1325" y="388" text-anchor="start" fill="#c09aff" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2">FUNCTIONS</text>
+<text x="1325" y="427" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Implementation</text>
+<text x="1325" y="461" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Execution</text>
+<text x="1325" y="495" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Metrology</text>
+<text x="1325" y="529" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Conformance audit</text>
+<text x="1562" y="388" text-anchor="start" fill="#c09aff" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2">OUTPUTS</text>
+<text x="1562" y="427" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Patches</text>
+<text x="1562" y="461" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Measurements</text>
+<text x="1562" y="495" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Verdict JSON</text>
+<path d="M1428 569V617" fill="none" stroke="#f1f6fc" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(1428 620) rotate(90)" d="M0 0L-14 -6V6Z" fill="#f1f6fc"/>
+<path d="M1452 569V617" fill="none" stroke="#f1f6fc" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(1452 566) rotate(-90)" d="M0 0L-14 -6V6Z" fill="#f1f6fc"/>
+<text x="960" y="370" text-anchor="middle" fill="#54e4fa" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="19" letter-spacing="0.7">CLAIM AUDIT</text>
+<path d="M812 386H1108" fill="none" stroke="#54e4fa" stroke-width="2.5" stroke-dasharray="9 6"/>
+<path transform="translate(1109 386) rotate(0)" d="M0 0L-14 -6V6Z" fill="#54e4fa"/>
+<text x="960" y="471" text-anchor="middle" fill="#c09aff" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="19" letter-spacing="0.7">CONFORMANCE AUDIT</text>
+<path d="M812 487H1108" fill="none" stroke="#c09aff" stroke-width="2.5" stroke-dasharray="9 6"/>
+<path transform="translate(811 487) rotate(180)" d="M0 0L-14 -6V6Z" fill="#c09aff"/>
+<rect x="150" y="622" width="1620" height="132" rx="5" fill="#1c2938" stroke="#f1f6fc" stroke-width="2"/>
+<text x="960" y="665" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="2">SHARED REPOSITORY — AEP</text>
+<path d="M150 683H1770" fill="none" stroke="#b9ccdf" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="352.5" y="727" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="1">RELAY_STATE</text>
+<path d="M555 683v71" fill="none" stroke="#b9ccdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="757.5" y="727" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="1">METHODS_NOTES</text>
+<path d="M960 683v71" fill="none" stroke="#b9ccdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="1162.5" y="727" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="1">ARTIFACT HASHES</text>
+<path d="M1365 683v71" fill="none" stroke="#b9ccdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="1567.5" y="727" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="1">CREDIT LEDGER</text>
+<path d="M400 755V794" fill="none" stroke="#f1f6fc" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(400 795) rotate(90)" d="M0 0L-14 -6V6Z" fill="#f1f6fc"/>
+<path d="M400 796L625 869 400 942 175 869Z" fill="#241f1a" stroke="#ffbd57" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="400" y="877" text-anchor="middle" fill="#ffbd57" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="23" letter-spacing="0">DISAGREEMENT?</text>
+<path d="M175 869H84V162H698" fill="none" stroke="#ffbd57" stroke-width="2.5" stroke-dasharray="none"/>
+<path transform="translate(700 162) rotate(0)" d="M0 0L-14 -6V6Z" fill="#ffbd57"/>
+<text x="132" y="855" text-anchor="middle" fill="#ffbd57" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="0">YES</text>
+<g transform="translate(66 516) rotate(-90)">
+<text x="0" y="0" text-anchor="middle" fill="#ffbd57" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="2">RECORDED OBSTRUCTION</text>
+</g>
+<path d="M625 869H762" fill="none" stroke="#f1f6fc" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(764 869) rotate(0)" d="M0 0L-14 -6V6Z" fill="#f1f6fc"/>
+<text x="690" y="855" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="0">NO</text>
+<rect x="765" y="825" width="390" height="88" rx="5" fill="#142335" stroke="#f1f6fc" stroke-width="2"/>
+<text x="960" y="878" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="1">ACCEPTED ARTIFACT</text>
+<rect x="1230" y="813" width="540" height="112" rx="5" fill="#202834" stroke="#93a2b3" stroke-width="2"/>
+<text x="1500" y="861" text-anchor="middle" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="1">INDEPENDENT REPLICATION</text>
+<text x="1500" y="896" text-anchor="middle" fill="#b9ccdf" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="22" letter-spacing="0">Second execution environment</text>
+<path d="M1488 757V810" fill="none" stroke="#f1f6fc" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(1488 812) rotate(90)" d="M0 0L-14 -6V6Z" fill="#f1f6fc"/>
+<path d="M1512 757V810" fill="none" stroke="#f1f6fc" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(1512 755) rotate(-90)" d="M0 0L-14 -6V6Z" fill="#f1f6fc"/>
+<path d="M60 968H1860" fill="none" stroke="#45586b" stroke-width="2" stroke-dasharray="none"/>
+<path d="M60 1021h43" fill="none" stroke="#54e4fa" stroke-width="3" stroke-dasharray="none"/>
+<text x="115" y="1028" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Proposal</text>
+<path d="M249 1021h43" fill="none" stroke="#c09aff" stroke-width="3" stroke-dasharray="none"/>
+<text x="304" y="1028" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Execution</text>
+<path d="M449 1021h43" fill="none" stroke="#ffbd57" stroke-width="3" stroke-dasharray="none"/>
+<text x="504" y="1028" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Authority</text>
+<path d="M645 1021h43" fill="none" stroke="#f1f6fc" stroke-width="3" stroke-dasharray="none"/>
+<text x="700" y="1028" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Evidence</text>
+<path d="M840 1021h43" fill="none" stroke="#b9ccdf" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="895" y="1028" text-anchor="start" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="400" font-size="21" letter-spacing="0">Review</text>
+<text x="1860" y="1011" text-anchor="end" fill="#f1f6fc" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="1.6">ONE EXECUTOR PER GATE</text>
+<text x="1860" y="1042" text-anchor="end" fill="#b9ccdf" font-family="Liberation Sans,Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="1">CROSS-AUDIT WITHOUT DUPLICATED EXECUTION</text>
+</svg>
