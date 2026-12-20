@@ -55,3 +55,60 @@ Chronological journal. Short dated entries: decision → link. Never a storage p
 **Next action.** Resume from the preserved branch and artifacts; resolve null-model runtime and implementation conformance before interpreting E4′ or launching the full TIER-1 cohort.
 
 **Status.** Reference crash fixes merged. Single-record execution documented. Full null-model validation and cohort-level conclusions remain open. Negative results are results.
+
+---
+
+## 2026-12-20 — First cohort run + cross-review; two hypotheses fail; FORK proposed
+
+**Decision.** Record the 2026-12-20 execution and its cross-review. Full evidence:
+`docs/PHASE_1_2026-12-20_G_H_AUDIT.md`. This entry authorizes no new runs.
+Executor: Qwen (Arena sandbox), seed 1618, machine `83ff6f589cd32eb8`; no push.
+
+**What happened.** Work Order v1 ran on nine MITDB arrhythmia recordings. The
+pre-registered list named ten (101–110), but 110 does not exist in the PhysioNet
+catalog, so nine were evaluated. Both denominators are kept; nothing was silently
+substituted. The four pre-registered tests:
+
+- **E1′ — is the measured quantity stable across the recording?** 8/9 pass.
+  Record 108 fails: its typical level shifts between the two halves even though
+  every window stayed above threshold.
+- **E2′ — do the four θ measures agree (six pairs, Spearman ρ ≥ +0.90)?** 0/9,
+  and not narrowly: the weakest pair per record lies between −0.35 and −0.96,
+  i.e. some measures move in opposite directions. Sign flips cannot rescue this.
+  The four measures are not one invariant.
+- **E3′ — does low coherence co-occur with the metric blowing up (ρ ≤ −0.50)?**
+  0/9, opposite sign: all correlations positive (+0.03…+0.75). Since 2026-08-31
+  the metric is the condition number of the velocity covariance, not the Finsler
+  Hessian; a positive sign is what that estimator predicts when motion becomes
+  more ordered, so this may be an estimator property, not a disease marker.
+- **E4′ — directional structure vs an isotropic null?** 9/9, fraction 1.000.
+  But the null randomizes directions and may be too easy for any smooth signal
+  to beat: this is separation from that control, not evidence of a special geometry.
+
+**Problems the cross-review caught.** (1) The standalone 101 run (117 windows)
+was overwritten by the cohort run, which kept only the first 30 windows of the
+same sequence; original bytes unrecoverable, regenerated run tagged `full117`.
+(2) The missing 110 had been counted as a failure; corrected to nine evaluated.
+
+**Module H.** Numerical S2 control passed Gate 1 after the reference was corrected
+from 1.0 to 1/√0.85 (the old comparison built in an offset larger than the
+tolerance). Executor-reported only; hardware untested, replication pending.
+
+**Next — WORK_ORDER v1.1 "FORK" (proposed, NOT approved).** Fresh cohort: the 18
+untouched NSRDB (healthy) records. MITDB snapshot frozen; G-v2 RC1 separate.
+Thresholds fixed before any run:
+- **F1 — two families.** Alignment {canon, proj} vs bending {TT, ASC}. Pass if on
+  ≥80% of records the median within-family ρ exceeds the median cross-family ρ.
+- **F2 — sign on healthy.** ≥15/18 NSRDB records with ρ(θ_canon, log cond) > 0 →
+  estimator property; ≤9/18 → MITDB-specific; between → NO_VERDICT.
+- **F3 — harder nulls.** Same windows vs Fourier phase surrogates, AR(1), RR
+  beat-shuffle. E4′ survives as anisotropy only if the real signal beats each
+  null's 95% envelope in ≥80% of windows on ≥80% of records; else demoted to a
+  smoothness detector.
+
+**Operational rule (proposed binding).** Write-once outputs: reject an existing
+destination file; tag every run; commit a SHA-256 manifest with the results.
+
+**Status.** Paused. E2′/E3′ failed on the evaluated MITDB subset; E1′/E4′
+conditional; full TIER-1 cohort verdict open (NSRDB unrun). FORK awaiting Anchor.
+Negative results are results.
